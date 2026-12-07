@@ -1,0 +1,100 @@
+{
+	"$schema": "./node_modules/@edgestation/sdk/manifest.schema.json",
+	"name": "Clock Enhanced",
+	"version": "1.0.0",
+	"description": "A minimal analog or digital clock with timers you start with a tap, one-tap restart of your last timer, and a pomodoro focus timer. Fits every size from 1x1 to 4x2.",
+	"author": "ACurry-Git",
+	"main": "dist/main.js",
+	"icon": "icon.svg",
+	"size": { "w": 2, "h": 1 },
+	"ambient": true,
+	"settings": [
+		{
+			"key": "face",
+			"label": "Face",
+			"type": "select",
+			"default": "analog",
+			"options": [
+				{ "value": "analog", "label": "Analog" },
+				{ "value": "digital", "label": "Digital" }
+			]
+		},
+		{
+			"key": "colors",
+			"label": "Colors",
+			"type": "select",
+			"default": "blue",
+			"options": [
+				{ "value": "blue", "label": "Match EdgeStation" },
+				{ "value": "mint", "label": "Mint" }
+			]
+		},
+		{
+			"key": "hours",
+			"label": "Time format",
+			"type": "select",
+			"default": "auto",
+			"options": [
+				{ "value": "auto", "label": "Automatic" },
+				{ "value": "12", "label": "12-hour (AM/PM)" },
+				{ "value": "24", "label": "24-hour" }
+			]
+		},
+		{
+			"key": "presets",
+			"label": "Quick timers (minutes, Name=minutes)",
+			"type": "text",
+			"default": "5, 10, 15, 25, 30, 60",
+			"placeholder": "Tea=12, 5, 10, 25, 60"
+		},
+		{
+			"key": "focus",
+			"label": "Pomodoro focus",
+			"type": "select",
+			"default": "25",
+			"options": [
+				{ "value": "15", "label": "15 minutes" },
+				{ "value": "20", "label": "20 minutes" },
+				{ "value": "25", "label": "25 minutes" },
+				{ "value": "30", "label": "30 minutes" },
+				{ "value": "45", "label": "45 minutes" },
+				{ "value": "50", "label": "50 minutes" }
+			]
+		},
+		{
+			"key": "break",
+			"label": "Pomodoro break",
+			"type": "select",
+			"default": "5",
+			"options": [
+				{ "value": "3", "label": "3 minutes" },
+				{ "value": "5", "label": "5 minutes" },
+				{ "value": "10", "label": "10 minutes" },
+				{ "value": "15", "label": "15 minutes" }
+			]
+		},
+		{
+			"key": "longBreak",
+			"label": "Pomodoro long break (after 4 rounds)",
+			"type": "select",
+			"default": "15",
+			"options": [
+				{ "value": "10", "label": "10 minutes" },
+				{ "value": "15", "label": "15 minutes" },
+				{ "value": "20", "label": "20 minutes" },
+				{ "value": "30", "label": "30 minutes" }
+			]
+		},
+		{
+			"key": "sound",
+			"label": "Sound when a timer ends",
+			"type": "select",
+			"default": "on",
+			"options": [
+				{ "value": "on", "label": "On" },
+				{ "value": "off", "label": "Off" }
+			]
+		}
+	],
+	"minAppVersion": "0.12.0"
+}
